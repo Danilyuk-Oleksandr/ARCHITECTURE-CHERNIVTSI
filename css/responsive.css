@@ -1,0 +1,376 @@
+@media(max-width:1100px) {
+    .main-nav {
+        gap: 10px
+    }
+
+    .nav__link {
+        font-size: 9px
+    }
+
+    .brand-name {
+        font-size: 11px
+    }
+
+    .header-inner {
+        gap: 12px
+    }
+}
+
+@media(max-width:900px) {
+    :root {
+        --header-height: 72px
+    }
+
+    .menu-toggle {
+        display: grid
+    }
+
+    .main-nav {
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 6vw 25px;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: .2s;
+        max-height: calc(100svh - var(--header-height));
+        overflow: auto
+    }
+
+    .main-nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: none
+    }
+
+    .nav__link {
+        font-size: 12px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .intro-layout,
+    .author-layout,
+    .person-feature,
+    .split-feature,
+    .heritage-lead {
+        grid-template-columns: 1fr;
+        gap: 35px
+    }
+
+    .intro-copy {
+        padding: 0
+    }
+
+    .landmark-grid {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .feature-card-large {
+        grid-row: span 2;
+        min-height: 650px
+    }
+
+    .feature-card {
+        min-height: 315px
+    }
+
+    .facts-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .route-panel {
+        grid-template-columns: 1fr
+    }
+
+    .route-graphic {
+        max-width: 380px;
+        width: 85%
+    }
+
+    .landmark-detail,
+    .landmark-detail:nth-child(even) {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px
+    }
+
+    .landmark-photo {
+        height: 440px
+    }
+
+    .detail-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .map-layout {
+        grid-template-columns: 1fr
+    }
+
+    .map-frame-wrap,
+    .map-frame-wrap iframe {
+        min-height: 430px;
+        height: 430px
+    }
+
+    .person-image {
+        max-width: 440px;
+        height: 480px
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .footer-main>div:first-child {
+        grid-column: 1/-1
+    }
+}
+
+@media(max-width:600px) {
+    .container {
+        width: 88vw
+    }
+
+    .hero {
+        min-height: 680px;
+        height: calc(90svh - var(--header-height))
+    }
+
+    .hero h1 {
+        font-size: clamp(3.5rem, 16vw, 5.5rem);
+        letter-spacing: -2px
+    }
+
+    .hero-index {
+        display: none
+    }
+
+    .hero-bottom {
+        font-size: 7px
+    }
+
+    .section {
+        padding: 70px 0
+    }
+
+    .section-intro {
+        padding-block: 80px
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 30px
+    }
+
+    .section-heading .text-link {
+        margin-top: 0
+    }
+
+    .landmark-grid {
+        grid-template-columns: 1fr
+    }
+
+    .feature-card,
+    .feature-card-large {
+        min-height: 390px;
+        grid-row: auto
+    }
+
+    .facts-grid {
+        gap: 25px 12px
+    }
+
+    .fact-number {
+        font-size: 32px
+    }
+
+    .fact-label {
+        font-size: 10px
+    }
+
+    .mini-timeline {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+        border-top: 0
+    }
+
+    .mini-timeline div {
+        border-top: 1px solid var(--gold);
+        padding-top: 12px
+    }
+
+    .mini-timeline div:before {
+        top: -5px
+    }
+
+    .quiz-promo-inner {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .route-panel {
+        padding: 45px 7%
+    }
+
+    .route-graphic {
+        height: 230px
+    }
+
+    .page-hero {
+        padding: 75px 0 55px
+    }
+
+    .page-title {
+        font-size: clamp(3.5rem, 16vw, 5rem)
+    }
+
+    .page-lead {
+        font-size: 23px
+    }
+
+    .period-detail,
+    .timeline-entry {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 22px
+    }
+
+    .period-date {
+        font-size: 42px
+    }
+
+    .style-intro {
+        grid-template-columns: 1fr;
+        gap: 10px
+    }
+
+    .style-grid {
+        grid-template-columns: 1fr
+    }
+
+    .style-card {
+        padding: 25px;
+        min-height: auto
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 16px
+    }
+
+    .landmark-list {
+        gap: 60px
+    }
+
+    .landmark-detail,
+    .landmark-detail:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 22px
+    }
+
+    .landmark-detail:nth-child(even) .landmark-photo {
+        order: 0
+    }
+
+    .landmark-photo {
+        height: 320px
+    }
+
+    .landmark-info h2 {
+        font-size: 37px
+    }
+
+    .passport-grid {
+        gap: 13px
+    }
+
+    .passport-grid b {
+        font-size: 10px
+    }
+
+    .person-image {
+        height: 390px;
+        max-width: none
+    }
+
+    .people-grid {
+        grid-template-columns: 1fr
+    }
+
+    .people-grid p {
+        min-height: 0
+    }
+
+    .person-facts {
+        grid-template-columns: 1fr
+    }
+
+    .comparison-widget {
+        aspect-ratio: 4/3
+    }
+
+    .comparison-caption {
+        font-size: 7px
+    }
+
+    .map-frame-wrap,
+    .map-frame-wrap iframe {
+        height: 350px;
+        min-height: 350px
+    }
+
+    .risk-grid {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .action-list>div {
+        grid-template-columns: 55px 1fr
+    }
+
+    .heritage-end h2 {
+        font-size: clamp(3.2rem, 14vw, 5rem)
+    }
+
+    .quiz-answers {
+        grid-template-columns: 1fr
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 18px
+    }
+
+    .footer-main>div:first-child {
+        grid-column: 1/-1
+    }
+
+    .footer-bottom {
+        font-size: 8px
+    }
+
+    .back-top {
+        right: 15px;
+        bottom: 15px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important
+    }
+}

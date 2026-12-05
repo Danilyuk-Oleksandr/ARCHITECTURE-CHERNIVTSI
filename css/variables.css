@@ -1,0 +1,30 @@
+:root {
+    --paper: #f4f0e8;
+    --paper-deep: #e9e1d5;
+    --ink: #242424;
+    --muted: #6f6a63;
+    --wine: #681f2d;
+    --wine-dark: #45131d;
+    --gold: #b79b72;
+    --sand: #d9d1c4;
+    --white: #fffdf8;
+    --line: rgba(36, 36, 36, .16);
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Manrope", Arial, sans-serif;
+    --container: min(1180px, 88vw);
+    --header-height: 84px;
+    --ease: cubic-bezier(.2, .7, .2, 1)
+}
+
+:root[data-theme="dark"] {
+    --paper: #201f1d;
+    --paper-deep: #2b2926;
+    --ink: #f2ede5;
+    --muted: #b8afa4;
+    --wine: #b66b79;
+    --wine-dark: #7b3542;
+    --gold: #c9ad83;
+    --sand: #48413b;
+    --white: #292725;
+    --line: rgba(244, 240, 232, .18)
+}
